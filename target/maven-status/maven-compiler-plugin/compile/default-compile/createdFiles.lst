@@ -1,0 +1,5 @@
+com\guessgame\controller\GameController.class
+com\guessgame\GuessingGameApplication.class
+com\guessgame\service\GameService.class
+com\guessgame\dto\GuessRequest.class
+com\guessgame\service\GameService$GameSession.class
